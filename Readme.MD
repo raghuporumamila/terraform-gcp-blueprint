@@ -98,4 +98,4 @@ module "production_fleet" {
 2. **Plan:** `terraform plan` (It will show you exactly how many VMs it will create).
 3. **Automate:** Eventually, you would hook this up to **GitHub Actions** or **Cloud Build** so that merging code to the `main` branch automatically runs the `apply`.
 
-**Would you like me to show you how to set up a "Cloud Build" trigger so GCP automatically deploys your Terraform whenever you push code?**
+**Please take a look at GitHubPipeline.MD so GCP automatically deploys your Terraform whenever you push code**
